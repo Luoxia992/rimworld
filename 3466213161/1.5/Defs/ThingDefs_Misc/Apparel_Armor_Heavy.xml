@@ -1,0 +1,271 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+    <!-- ==================================== Heavy Armor =====================================-->
+
+  <ThingDef Name="RH2ApparelHD2_HeavyArmorBase" ParentName="ArmorMachineableBase" Abstract="True">
+    <techLevel>Spacer</techLevel>
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <researchPrerequisite>PoweredArmor</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>RH2Bench_SEAFMachiningBench</li>
+      </recipeUsers>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/PowerArmor/PowerArmor</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <generateCommonality>2</generateCommonality>
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <MaxHitPoints>340</MaxHitPoints>
+      <Mass>12</Mass>
+      <Flammability>0.8</Flammability>
+      <ArmorRating_Sharp>1.06</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.54</ArmorRating_Heat>
+      <Insulation_Cold>34</Insulation_Cold>
+      <Insulation_Heat>10</Insulation_Heat>
+      <EquipDelay>14</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <MoveSpeed>-0.4</MoveSpeed>
+      <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.3</SlaveSuppressionOffset>
+    </equippedStatOffsets>
+    <thingCategories>
+      <li>RH2Apparel_SEAF_Armor</li>
+    </thingCategories>
+    <tradeTags>
+      <li>RH2_SEAF_HiTechArmor</li>
+      <li>RH2_SEAF_Armor</li>
+    </tradeTags>
+    <costList>
+      <ComponentSpacer>4</ComponentSpacer>
+      <Plasteel>100</Plasteel>
+      <Uranium>20</Uranium>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/PowerArmor/PowerArmor</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <defaultOutfitTags>
+        <li>Soldier</li>
+      </defaultOutfitTags>
+      <useDeflectMetalEffect>true</useDeflectMetalEffect>
+      <soundWear>Wear_PowerArmor</soundWear>
+      <soundRemove>Remove_PowerArmor</soundRemove>
+    </apparel>
+
+    <comps>
+      <li Class="CompProperties_Biocodable"/>
+    </comps>
+    <thingSetMakerTags>
+      <li>RewardStandardHighFreq</li>
+    </thingSetMakerTags>
+  </ThingDef>
+
+	<!-- Helldiver Heavy -->
+
+  <!-- DP-40 Helmet -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_DP40Helmet</defName>
+    <label>DP-40 helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is often used by imperial scout troops or glitterworld police forces.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/DP40Headgear_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/FS-05/DP40Headgear</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_SEAF_DemocracyOfficer</li>
+        <li>RHApparel_SEAF_DemocracyOfficer_Set</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef> 
+
+  <!-- Helldiver -->
+
+  <ThingDef ParentName="RH2ApparelHD2_HeavyArmorBase">
+    <defName>RH2ApparelHD2_FS05HeavyArmor</defName>
+    <label>FS-05 heavy armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is often used by imperial scout troops and glitterworld police forces.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/DemocracyArmor_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/FS-05/DemocracyArmor</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_SEAF_DemocracyOfficer</li>
+        <li>RHApparel_SEAF_DemocracyOfficer_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+  </ThingDef>  
+	  
+	  
+	  <!-- FS-23 Helmet -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_FS23Helmet</defName>
+    <label>FS-23 helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is often used by imperial scout troops or glitterworld police forces.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/FS23BattleMasterHeadgear_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/FS-23/FS23BattleMasterHeadgear</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_Gunner</li>
+        <li>RHApparel_Helldiver_GunnerSet</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef> 
+  
+    <!-- FS-23 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_HeavyArmorBase">
+    <defName>RH2ApparelHD2_FS23HeavyArmor</defName>
+    <label>FS-23 heavy armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is often used by imperial scout troops and glitterworld police forces.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/FS23BattleMaster_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/FS-23/FS23BattleMaster</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_Gunner</li>
+        <li>RHApparel_Helldiver_GunnerSet</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+  </ThingDef>  
+	
+
+  <!-- PH-202 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_HeavyArmorBase">
+    <defName>RH2ApparelHD2_PH202HeavyArmor</defName>
+    <label>PH-202 heavy armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is often used by imperial scout troops and glitterworld police forces.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/PH202_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/PH-202/PH202</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_PH202</li>
+        <li>RHApparel_Helldiver_ViperCommando</li>
+        <li>RHApparel_Helldiver_ViperCommandoSet</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+  </ThingDef>  	  
+  
+	  <!-- PH-202 Helmet -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_PH202Helmet</defName>
+    <label>PH-202 helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is often used by imperial scout troops or glitterworld police forces.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/PH202Headgear_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/PH-202/PH202Headgear</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_PH202</li>
+        <li>RHApparel_Helldiver_ViperCommando</li>
+        <li>RHApparel_Helldiver_ViperCommandoSet</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef> 
+  
+</Defs>

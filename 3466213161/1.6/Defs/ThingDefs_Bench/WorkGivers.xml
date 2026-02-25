@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+
+  <!-- ============= Tailoring ============= -->
+
+  <WorkGiverDef>
+    <defName>DoBillsMakeRH2SEAFEquipment</defName>
+    <label>make equipment</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>Smithing</workType>
+    <priorityInType>110</priorityInType>
+    <fixedBillGiverDefs>
+      <li>RH2Bench_SEAFMachiningBench</li>
+    </fixedBillGiverDefs>
+    <verb>craft</verb>
+    <gerund>crafting at</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <prioritizeSustains>true</prioritizeSustains>
+  </WorkGiverDef>
+
+
+</Defs>

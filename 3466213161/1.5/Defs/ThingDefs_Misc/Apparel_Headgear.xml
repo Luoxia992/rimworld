@@ -1,0 +1,580 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef Name="RH2ApparelHD2_ArmorHelmetBase" ParentName="ArmorHelmetMakeableBase" Abstract="True">
+    <techLevel>Spacer</techLevel>
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <researchPrerequisite>ReconArmor</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>RH2Bench_SEAFMachiningBench</li>
+      </recipeUsers>
+    </recipeMaker>
+
+    <tradeTags>
+      <li>RH2_SEAF_HiTechArmor</li>
+    </tradeTags>
+    <generateCommonality>2</generateCommonality>
+    <statBases>
+      <WorkToMake>15750</WorkToMake>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Mass>1</Mass>
+      <Flammability>0.4</Flammability>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.4</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.46</ArmorRating_Heat>
+      <Insulation_Cold>4</Insulation_Cold>
+      <Insulation_Heat>2</Insulation_Heat>
+      <EquipDelay>2</EquipDelay>
+    </statBases>
+    <costList>
+      <ComponentSpacer>1</ComponentSpacer>
+      <Plasteel>30</Plasteel>
+    </costList>
+	
+    <apparel>
+      <bodyPartGroups>
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <defaultOutfitTags>
+        <li>Soldier</li>
+      </defaultOutfitTags>
+      <useDeflectMetalEffect>true</useDeflectMetalEffect>
+	  
+    </apparel>
+	
+    <comps>
+      <li Class="CompProperties_Biocodable"/>
+    </comps>
+    <thingSetMakerTags>
+      <li>RewardStandardHighFreq</li>
+    </thingSetMakerTags>
+	
+	<thingCategories Inherit='False'>
+      <li>RH2Headgear_Headgear</li>
+    </thingCategories>
+  </ThingDef>   
+  
+  <!-- B-01 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_B01Helmet</defName>
+    <label>B-01 helmet (A)</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/B01Headgear_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/B-01/B01Headgear</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_B01</li>
+        <li>RHApparel_Helldiver_CreekVet</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>    
+  
+  <!-- B-01 B -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_B01Helmet_B</defName>
+    <label>B-01 helmet (B)</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/B01Headgear_B_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/B-01/B01Headgear_B</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_B01</li>
+        <li>RHApparel_Helldiver_CreekVet</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>    
+  
+  
+  <!-- SA-25 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_SA25Helmet</defName>
+    <label>SA-25 helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/SA25Headgear_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/SA-25/SA25Headgear</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_SA25</li>
+        <li>RHApparel_Helldiver_CreekVet</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>  
+  
+  <!-- CD-02 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_CD02Helmet</defName>
+    <label>CD-02 helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/CD02Headgear_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/CD-02_Chaosdiver/CD02Headgear</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_CD02</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+  
+    <!-- TR-7 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_TR7Helmet</defName>
+    <label>TR-7 helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/TR7Headgear_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/TR-7/TR7Headgear</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_TR7</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>      
+  
+    <!-- TR-40 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_TR40Helmet</defName>
+    <label>TR-40 helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/TR40Headgear_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/TR-40/TR40Headgear</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_SA25</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>     
+  
+  <!-- DP-00 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_DP00Helmet</defName>
+    <label>DP-00 helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/DP00Helmet_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/DP-00/DP00Helmet</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_DP00</li>
+        <li>RHApparel_Helldiver_CreekVet</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>     
+  
+    <!-- DP-53 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_DP53Helmet</defName>
+    <label>DP-53 helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/DP53Headgear_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/DP-53/DP53Headgear</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_SA25</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>    
+    
+	<!-- TR-117 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_TR117Helmet</defName>
+    <label>TR-117 helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/TR117Helmet_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/TR-117/TR117Helmet</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_TR117</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>        
+	
+	
+	<!-- UF-50 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_UF50Helmet</defName>
+    <label>UF-50 helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/UF50_Helmet_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/UF-50/UF50_Helmet</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_UF50</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>    	
+  
+  <!-- UF-84 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_UF84Helmet</defName>
+    <label>UF-84 helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/UF84_Helmet_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/UF-84/UF84_Helmet</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_UF84</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>      
+  
+  <!-- CM-09 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_CM09Helmet</defName>
+    <label>CM-09 helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/CM09Headgear_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/B-24/CM09Headgear</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_CM09</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>      
+  
+  <!-- AF-91 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_AF91Helmet</defName>
+    <label>AF-91 helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/AF91Headgear_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/AF-91/AF91Headgear</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_AF91</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+	  <immuneToToxGasExposure>true</immuneToToxGasExposure>
+    </apparel>
+	
+	<equippedStatOffsets>
+      <ToxicEnvironmentResistance>0.8</ToxicEnvironmentResistance>  
+    </equippedStatOffsets>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>      
+  
+  <!-- CE-81 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_CE81Helmet</defName>
+    <label>CE-81 helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/CE81Headgear_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/CE-81/CE81Headgear</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_CE81</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>    
+
+
+</Defs>

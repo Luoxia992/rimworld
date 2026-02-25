@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: AF-91 helmet -->
+  <RH2ApparelHD2_AF91Helmet.label>AF-91“实地化学家”头盔</RH2ApparelHD2_AF91Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_AF91Helmet.description>这套盔甲配备看似友好的头盔，一眼就能辨别灵感源自深受孩童喜爱的节目“科研潜兵珍·施莱佛”</RH2ApparelHD2_AF91Helmet.description>
+  
+  <!-- EN: B-01 helmet (A) -->
+  <RH2ApparelHD2_B01Helmet.label>B-01“战术”头盔（A）</RH2ApparelHD2_B01Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_B01Helmet.description>超级地球制式装甲，使用驱逐舰舰体的同种钛合金制成。</RH2ApparelHD2_B01Helmet.description>
+  
+  <!-- EN: B-01 helmet (B) -->
+  <RH2ApparelHD2_B01Helmet_B.label>B-01“战术”头盔（A）</RH2ApparelHD2_B01Helmet_B.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_B01Helmet_B.description>超级地球制式装甲，使用驱逐舰舰体的同种钛合金制成。</RH2ApparelHD2_B01Helmet_B.description>
+  
+  <!-- EN: CD-02 helmet -->
+  <RH2ApparelHD2_CD02Helmet.label>CD-02“突击”头盔</RH2ApparelHD2_CD02Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_CD02Helmet.description>超级地球制式装甲，使用驱逐舰舰体的同种钛合金制成。\n\n译者注：游戏里并没有这套盔甲，因此沿用B-01的翻译。\n其实原文都是照搬的海军/斥候盔甲的描述，我觉得这样很没意思因此使用HD2的游戏文本。</RH2ApparelHD2_CD02Helmet.description>
+  
+  <!-- EN: CE-81 helmet -->
+  <RH2ApparelHD2_CE81Helmet.label>CE-81“巨人”头盔</RH2ApparelHD2_CE81Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_CE81Helmet.description>最耐用的工兵盔甲之一。每一套盔甲的质量检测流程都是抵抗一只成年强袭虫的冲撞。</RH2ApparelHD2_CE81Helmet.description>
+  
+  <!-- EN: CM-09 helmet -->
+  <RH2ApparelHD2_CM09Helmet.label>CM-09“碎骨杀手”头盔</RH2ApparelHD2_CM09Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_CM09Helmet.description>原型是殖民地外科医生的手术袍，外科医生经常在手术中途被打断，受命立即前去执行防卫任务。</RH2ApparelHD2_CM09Helmet.description>
+  
+  <!-- EN: DP-00 helmet -->
+  <RH2ApparelHD2_DP00Helmet.label>DP-00“战术”头盔</RH2ApparelHD2_DP00Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_DP00Helmet.description>每位市民都认识这套经典盔甲：在第一次星系战争，绝地潜兵英雄就是穿着它彻底击败终结族、生化人和光能者。</RH2ApparelHD2_DP00Helmet.description>
+  
+  <!-- EN: DP-53 helmet -->
+  <RH2ApparelHD2_DP53Helmet.label>DP-53“自由救星”头盔</RH2ApparelHD2_DP53Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_DP53Helmet.description>如实还原巅峰之战的盔甲。尊重他们的遗产，骄傲地将其穿在身上。</RH2ApparelHD2_DP53Helmet.description>
+  
+  <!-- EN: SA-25 helmet -->
+  <RH2ApparelHD2_SA25Helmet.label>SA-25“钢铁士兵”头盔</RH2ApparelHD2_SA25Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_SA25Helmet.description>为维持盔甲的良好性能，制造者建议避免长时间将盔甲浸入咸水。</RH2ApparelHD2_SA25Helmet.description>
+  
+  <!-- EN: TR-117 helmet -->
+  <RH2ApparelHD2_TR117Helmet.label>TR-117“阿尔法指挥官”头盔</RH2ApparelHD2_TR117Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_TR117Helmet.description>为那些强大自信到不需要任何保证的战士而设计。</RH2ApparelHD2_TR117Helmet.description>
+  
+  <!-- EN: TR-40 helmet -->
+  <RH2ApparelHD2_TR40Helmet.label>TR-40“金鹰”头盔</RH2ApparelHD2_TR40Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_TR40Helmet.description>穿上这套可见度极高的装甲，缭绕烟雾和喷溅的内脏都挡不住你的风采。</RH2ApparelHD2_TR40Helmet.description>
+  
+  <!-- EN: TR-7 helmet -->
+  <RH2ApparelHD2_TR7Helmet.label>TR-7“形象大使”头盔</RH2ApparelHD2_TR7Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_TR7Helmet.description>SUMY公司制作的促销盔甲，是大获成功的冷冻酸奶营销策略的一部分。</RH2ApparelHD2_TR7Helmet.description>
+  
+  <!-- EN: UF-50 helmet -->
+  <RH2ApparelHD2_UF50Helmet.label>UF-50“猎犬”头盔</RH2ApparelHD2_UF50Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_UF50Helmet.description>赋予盔甲标志性光泽的红色20,000颜料恐会导致DNA快速解旋，建议用户不要划伤漆面。</RH2ApparelHD2_UF50Helmet.description>
+  
+  <!-- EN: UF-84 helmet -->
+  <RH2ApparelHD2_UF84Helmet.label>UF-84“疑虑克星头盔</RH2ApparelHD2_UF84Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_UF84Helmet.description>即要看使是最顽固的异见分子，只到这套盔甲，就会弃暗投明</RH2ApparelHD2_UF84Helmet.description>
+  
+</LanguageData>

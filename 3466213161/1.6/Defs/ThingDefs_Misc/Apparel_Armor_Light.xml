@@ -1,0 +1,529 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+        <!-- ======================================= Light Armor =======================================-->
+  
+  <ThingDef Name="RH2ApparelHD2_LightArmorBase" ParentName="ArmorMachineableBase" Abstract="True">
+    <techLevel>Spacer</techLevel>
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <researchPrerequisite>ReconArmor</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>RH2Bench_SEAFMachiningBench</li>
+      </recipeUsers>
+    </recipeMaker>
+	
+	<!-- Light Armor -->
+	
+    <generateCommonality>2</generateCommonality>
+    <tradeTags>
+      <li>RH2_SEAF_HiTechArmor</li>
+      <li>RH2_SEAF_Armor</li>
+    </tradeTags>
+    <statBases>
+      <WorkToMake>45000</WorkToMake>
+      <MaxHitPoints>280</MaxHitPoints>
+      <Mass>7</Mass>
+      <Flammability>0.8</Flammability>
+      <ArmorRating_Sharp>0.87</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.35</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.50</ArmorRating_Heat>
+      <Insulation_Cold>75</Insulation_Cold>
+      <Insulation_Heat>20</Insulation_Heat>
+      <EquipDelay>7</EquipDelay>
+    </statBases>
+	
+	<equippedStatOffsets>
+	<MoveSpeed>0.05</MoveSpeed>
+    <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.30</VacuumResistance>	  
+	</equippedStatOffsets>
+	
+    <thingCategories>
+      <li>RH2Apparel_SEAF_Armor</li>
+    </thingCategories>
+	
+    <costList>
+      <ComponentSpacer>2</ComponentSpacer>
+      <Plasteel>60</Plasteel>
+    </costList>
+	
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      
+      <layers>
+        <li>Middle</li>
+      </layers>
+	  
+      <defaultOutfitTags>
+        <li>SEAF</li>
+      </defaultOutfitTags>
+      <useDeflectMetalEffect>true</useDeflectMetalEffect>
+      <soundWear>Wear_PowerArmor</soundWear>
+      <soundRemove>Remove_PowerArmor</soundRemove>
+    </apparel>
+
+    <comps>
+      <li Class="CompProperties_Biocodable"/>
+    </comps>
+    <thingSetMakerTags>
+      <li>RewardStandardHighFreq</li>
+    </thingSetMakerTags>
+  </ThingDef>
+  
+  <!-- SC-30 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_MediumArmorBase">
+    <defName>RH2ApparelHD2_SC30Armor</defName>
+    <label>SC-30 armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is often used by Helldiver scout.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/SC30_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/SC-30/SC30</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_SC30</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+	
+  </ThingDef>
+  
+  	  <!-- SC-30 Helmet -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_SC30Helmet</defName>
+    <label>SC-30 helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is often used by Helldiver scout.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/SC30Helmet_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/SC-30/SC30Helmet</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_SC30</li>
+        <li>RHApparel_Helldiver_CreekVet</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>       
+  
+
+	  <!-- SC-37 Helmet -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_SC37Helmet</defName>
+    <label>SC-37 helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is often used by Helldiver scout.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/SC37Headgear_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/SC-37/SC37Headgear</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_SC37</li>
+        <li>RHApparel_Helldiver_Pilot</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>       
+  
+    <!-- SC-37 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_MediumArmorBase">
+    <defName>RH2ApparelHD2_SC37Armor</defName>
+    <label>SC-37 armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is often used by Helldiver scout.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/SC37_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/SC-37/SC37</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_SC37</li>
+		<li>RHApparel_Helldiver_Pilot</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+	
+  </ThingDef>
+  
+  <!-- UF-16 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_MediumArmorBase">
+    <defName>RH2ApparelHD2_UF16Armor</defName>
+    <label>UF-16 armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is often used by Helldiver scout.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/UF16_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/UF-16/UF16</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_SC30</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+	
+  </ThingDef>
+	
+	  <!-- UF-16 Helmet -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_UF16Helmet</defName>
+    <label>UF-16 helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is often used by Helldiver scout.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/UF16_Helmet_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/UF-16/UF16_Helmet</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_UF16</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>     
+  
+  	  <!-- CM-21 Helmet -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_CM21Helmet</defName>
+    <label>CM-21 helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is often used by Helldiver scout.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/CM21Headgear_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/CM-21/CM21Headgear</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_SC37</li>
+        <li>RHApparel_Helldiver_Pilot</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>       
+  
+    <!-- CM-21 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_MediumArmorBase">
+    <defName>RH2ApparelHD2_CM21Armor</defName>
+    <label>CM-21 armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is often used by Helldiver scout.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/CM21_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/CM-21/CM21</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_SC37</li>
+		<li>RHApparel_Helldiver_Pilot</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+	
+  </ThingDef>
+  
+    <!-- PH-9 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_MediumArmorBase">
+    <defName>RH2ApparelHD2_PH9Armor</defName>
+    <label>PH-9 armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is often used by Helldiver scout.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/PH9_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/PH-9/PH9</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_PH9</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+	
+  </ThingDef>
+  
+  	  <!-- PH-9 Helmet -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_PH9Helmet</defName>
+    <label>PH-9 helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is often used by Helldiver scout.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/PH9Helmet_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/PH-9/PH9Helmet</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_PH9</li>
+        <li>RHApparel_Helldiver_ViperCommando</li>
+        <li>RHApparel_Helldiver_ViperCommandoSet</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>       
+  
+  <!-- SC-34 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_MediumArmorBase">
+    <defName>RH2ApparelHD2_SC34Armor</defName>
+    <label>SC-34 armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is often used by Helldiver scout.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/SC34_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/SC-34/SC34</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_SC34</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+	
+  </ThingDef>
+  
+  	  <!-- SC-34 Helmet -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_SC34Helmet</defName>
+    <label>SC-34 helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is often used by Helldiver scout.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/SC34Headgear_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/SC-34/SC34Headgear</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_SC34</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>     
+  
+  <!-- CE-07 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_MediumArmorBase">
+    <defName>RH2ApparelHD2_CE07Armor</defName>
+    <label>CE-07 armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is often used by Helldiver scout.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/CE07_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/CE-07/CE07</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_CE07</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+	
+  </ThingDef>
+  
+  	  <!-- CE-07 Helmet -->
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_CE07Helmet</defName>
+    <label>CE-07 helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is often used by Helldiver scout.</description>
+    
+	<graphicData>
+      <texPath>Things/Apparel/Display/CE07Helmet_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Armor/CE-07/CE07Helmet</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_CE07</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+      <!--<forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>-->
+    </apparel>
+	
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>   
+	
+</Defs>

@@ -1,0 +1,306 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+        <!-- ======================================= Cape Foesmasher =======================================-->
+  
+  <ThingDef Name="RH2ApparelHD2_CapeBase" ParentName="ApparelMakeableBase" Abstract="True">
+	
+    <costStuffCount>80</costStuffCount>
+	
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+	
+    <thingCategories>
+      <li>RH2Apparel_SEAF_Capes</li>
+    </thingCategories>
+	
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToMake>16000</WorkToMake>
+      <Mass>1</Mass>
+      <StuffEffectMultiplierArmor>0.3</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.60</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.85</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>3</EquipDelay>
+    </statBases>
+	
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      
+	  <useWornGraphicMask>true</useWornGraphicMask>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+      <canBeGeneratedToSatisfyToxicEnvironmentResistance>false</canBeGeneratedToSatisfyToxicEnvironmentResistance>
+      <shellRenderedBehindHead>true</shellRenderedBehindHead>
+      
+	  <layers>
+        <li>Shell</li>
+      </layers>
+      
+	  <tags>
+        <li>SEAF_Cape</li>
+        <!--<li>Cape</li>
+        <li>Royal</li>
+        <li>RoyalTier2</li>
+        <li>RoyalTier5</li>-->
+      </tags>
+	  
+	<drawData>
+	    <dataSouth>
+          <layer>10</layer>
+        </dataSouth>	    
+		<!--<dataNorth>
+          <layer>30</layer>
+        </dataNorth>-->
+	</drawData>
+    </apparel>
+	
+    <recipeMaker>
+      <displayPriority>235</displayPriority>
+	  <recipeUsers Inherit="False">
+        <li>RH2Bench_SEAFMachiningBench</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+  
+  
+    <!-- Foesmasher -->
+
+  <ThingDef ParentName="RH2ApparelHD2_CapeBase">
+    <defName>RH2ApparelHD2_Cape_Foesmasher</defName>
+	<label>helldiver cape (foesmasher)</label>
+    <description>A long cape of elegant design. It hangs over one side of the torso.</description>
+    <possessionCount>1</possessionCount>
+	
+    <graphicData>
+      <texPath>Things/Apparel/Display/Cape_Foesmasher</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>1.05</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Cape/Foesmasher/Cape_Foesmasher</wornGraphicPath>
+	</apparel>
+	
+  </ThingDef>         
+  
+  <!-- Fallen Heroes -->
+
+  <ThingDef ParentName="RH2ApparelHD2_CapeBase">
+    <defName>RH2ApparelHD2_Cape_FallenHeroes</defName>
+	<label>helldiver cape (fallen heroes)</label>
+    <description>A long cape of elegant design. It hangs over one side of the torso.</description>
+    <possessionCount>1</possessionCount>
+	
+    <graphicData>
+      <texPath>Things/Apparel/Display/Cape_FallenHeroes</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>1.05</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Cape/FallenHeroes/Cape_FallenHeroes</wornGraphicPath>
+	</apparel>
+	
+  </ThingDef>       
+  
+  <!-- Will Of The People -->
+
+  <ThingDef ParentName="RH2ApparelHD2_CapeBase">
+    <defName>RH2ApparelHD2_Cape_WillOfThePeople</defName>
+	<label>helldiver cape (will of the people)</label>
+    <description>A long cape of elegant design. It hangs over one side of the torso.</description>
+    <possessionCount>1</possessionCount>
+	
+    <graphicData>
+      <texPath>Things/Apparel/Display/Cape_WillOfThePeople</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>1.05</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Cape/WillOfThePeople/Cape_WillOfThePeople</wornGraphicPath>
+	</apparel>  
+	
+	</ThingDef>     
+	
+	<!-- Cresting Honor -->
+
+  <ThingDef ParentName="RH2ApparelHD2_CapeBase">
+    <defName>RH2ApparelHD2_Cape_CrestingHonor</defName>
+	<label>helldiver cape (cresting honor)</label>
+    <description>A long cape of elegant design. It hangs over one side of the torso.</description>
+    <possessionCount>1</possessionCount>
+	
+    <graphicData>
+      <texPath>Things/Apparel/Display/Cape_CrestingHonor</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>1.05</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Cape/CrestingHonor/Cape_CrestingHonor</wornGraphicPath>
+	</apparel>
+	
+  </ThingDef>     
+  
+  <!-- Chaosdiver -->
+
+  <ThingDef ParentName="RH2ApparelHD2_CapeBase">
+    <defName>RH2ApparelHD2_Cape_Chaosdiver</defName>
+	<label>helldiver cape (chaosdiver)</label>
+    <description>A long cape of elegant design. It hangs over one side of the torso.</description>
+    <possessionCount>1</possessionCount>
+	
+    <graphicData>
+      <texPath>Things/Apparel/Display/Cape_ChaosDiver</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>1.05</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Cape/Chaosdiver/Cape_ChaosDiver</wornGraphicPath>
+	</apparel>
+	
+  </ThingDef>      
+  
+  <!-- Executioners Canopy -->
+
+  <ThingDef ParentName="RH2ApparelHD2_CapeBase">
+    <defName>RH2ApparelHD2_Cape_ExecutionersCanopy</defName>
+	<label>helldiver cape (executioner's canopy)</label>
+    <description>A long cape of elegant design. It hangs over one side of the torso.</description>
+    <possessionCount>1</possessionCount>
+	
+    <graphicData>
+      <texPath>Things/Apparel/Display/Cape_ExecutionersCanopy</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>1.05</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Cape/ExecutionersCanopy/Cape_ExecutionersCanopy</wornGraphicPath>
+	</apparel>
+	
+  </ThingDef>    
+  
+  <!-- Fruit Of Faultless Virtue -->
+
+  <ThingDef ParentName="RH2ApparelHD2_CapeBase">
+    <defName>RH2ApparelHD2_Cape_FruitOfFaultlessVirtue</defName>
+	<label>helldiver cape (fruit of faultless virtue)</label>
+    <description>A long cape of elegant design. It hangs over one side of the torso.</description>
+    <possessionCount>1</possessionCount>
+	
+    <graphicData>
+      <texPath>Things/Apparel/Display/Cape_ProofOfFaultlessVirtue</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>1.05</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Cape/ProofOfFaultlessVirtue/Cape_ProofOfFaultlessVirtue</wornGraphicPath>
+	</apparel>
+	
+  </ThingDef>  
+    
+	<!-- Pride Of The Whisleblower -->
+
+  <ThingDef ParentName="RH2ApparelHD2_CapeBase">
+    <defName>RH2ApparelHD2_Cape_PrideOfTheWhisleblower</defName>
+	<label>helldiver cape (pride of the whisleblower)</label>
+    <description>A long cape of elegant design. It hangs over one side of the torso.</description>
+    <possessionCount>1</possessionCount>
+	
+    <graphicData>
+      <texPath>Things/Apparel/Display/Cape_PrideOfTheWhisleblower</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>1.05</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Cape/PrideOfTheWhisleblower/Cape_PrideOfTheWhisleblower</wornGraphicPath>
+	</apparel>
+	
+  </ThingDef>  	
+  
+  <!-- Cover Of Darkness-->
+
+  <ThingDef ParentName="RH2ApparelHD2_CapeBase">
+    <defName>RH2ApparelHD2_Cape_CoverOfDarkness</defName>
+	<label>helldiver cape (cover of darkness)</label>
+    <description>A long cape of elegant design. It hangs over one side of the torso.</description>
+    <possessionCount>1</possessionCount>
+	
+    <graphicData>
+      <texPath>Things/Apparel/Display/Cape_CoverOfDarkness</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>1.05</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Cape/CoverOfDarkness/Cape_CoverOfDarkness</wornGraphicPath>
+	</apparel>
+	
+  </ThingDef>    
+  
+  <!-- Crimson Fang -->
+
+  <ThingDef ParentName="RH2ApparelHD2_CapeBase">
+    <defName>RH2ApparelHD2_Cape_CrimsonFang</defName>
+	<label>helldiver cape (crimson fang)</label>
+    <description>A long cape of elegant design. It hangs over one side of the torso.</description>
+    <possessionCount>1</possessionCount>
+	
+    <graphicData>
+      <texPath>Things/Apparel/Display/Cape_CrimsonFang</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>1.05</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Cape/CrimsonFang/Cape_CrimsonFang</wornGraphicPath>
+	</apparel>
+	
+  </ThingDef>    
+  
+  <!-- Eagles Fury -->
+
+  <ThingDef ParentName="RH2ApparelHD2_CapeBase">
+    <defName>RH2ApparelHD2_Cape_EaglesFury</defName>
+	<label>helldiver cape (eagle's fury)</label>
+    <description>A long cape of elegant design. It hangs over one side of the torso.</description>
+    <possessionCount>1</possessionCount>
+	
+    <graphicData>
+      <texPath>Things/Apparel/Display/Cape_EaglesFury</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <drawSize>1.05</drawSize>
+    </graphicData>
+	
+	<apparel>
+	<wornGraphicPath>Things/Apparel/Cape/EaglesFury/Cape_EaglesFury</wornGraphicPath>
+	</apparel>
+	
+  </ThingDef>  
+  
+</Defs>

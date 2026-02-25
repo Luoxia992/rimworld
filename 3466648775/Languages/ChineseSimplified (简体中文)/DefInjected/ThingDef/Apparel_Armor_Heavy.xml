@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: DP-40 helmet -->
+  <RH2ApparelHD2_DP40Helmet.label>DP-40“联邦英雄”头盔</RH2ApparelHD2_DP40Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is often used by imperial scout troops or glitterworld police forces. -->
+  <RH2ApparelHD2_DP40Helmet.description>设计初衷是用于仪式，但事实证明，它鼓舞人心的力量在战场上同样奏效。</RH2ApparelHD2_DP40Helmet.description>
+  
+  <!-- EN: FS-05 heavy armor -->
+  <RH2ApparelHD2_FS05HeavyArmor.label>FS-05“神射手”装甲</RH2ApparelHD2_FS05HeavyArmor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is often used by imperial scout troops and glitterworld police forces. -->
+  <RH2ApparelHD2_FS05HeavyArmor.description>早期原型曾使用抗震凝胶，而此盔甲利用内置陀螺仪稳定瞄准动作。</RH2ApparelHD2_FS05HeavyArmor.description>
+  
+  <!-- EN: FS-23 heavy armor -->
+  <RH2ApparelHD2_FS23HeavyArmor.label>FS-23“战斗大师”装甲</RH2ApparelHD2_FS23HeavyArmor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is often used by imperial scout troops and glitterworld police forces. -->
+  <RH2ApparelHD2_FS23HeavyArmor.description>这套可稳定瞄准动作的盔甲出乎意料地受到了外星观鸟爱好者的青睐，在二级市场大获成功。</RH2ApparelHD2_FS23HeavyArmor.description>
+  
+  <!-- EN: FS-23 helmet -->
+  <RH2ApparelHD2_FS23Helmet.label>FS-23“战斗大师”头盔</RH2ApparelHD2_FS23Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is often used by imperial scout troops or glitterworld police forces. -->
+  <RH2ApparelHD2_FS23Helmet.description>这套可稳定瞄准动作的盔甲出乎意料地受到了外星观鸟爱好者的青睐，在二级市场大获成功。</RH2ApparelHD2_FS23Helmet.description>
+  
+  <!-- EN: PH-202 heavy armor -->
+  <RH2ApparelHD2_PH202HeavyArmor.label>PH-202“折枝”装甲</RH2ApparelHD2_PH202HeavyArmor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is often used by imperial scout troops and glitterworld police forces. -->
+  <RH2ApparelHD2_PH202HeavyArmor.description>省去覆盖上肢的布料，自由行动的空间、排汗，以及与队友之间的上肢力量交流都将得到优化。</RH2ApparelHD2_PH202HeavyArmor.description>
+  
+  <!-- EN: PH-202 helmet -->
+  <RH2ApparelHD2_PH202Helmet.label>PH-202“折枝”头盔</RH2ApparelHD2_PH202Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is often used by imperial scout troops or glitterworld police forces. -->
+  <RH2ApparelHD2_PH202Helmet.description>省去覆盖上肢的布料，自由行动的空间、排汗，以及与队友之间的上肢力量交流都将得到优化。</RH2ApparelHD2_PH202Helmet.description>
+  
+</LanguageData>

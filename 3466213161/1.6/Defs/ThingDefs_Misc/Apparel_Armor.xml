@@ -1,0 +1,506 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+        <!-- ======================================= Medium Armor =======================================-->
+  
+  <ThingDef Name="RH2ApparelHD2_MediumArmorBase" ParentName="ArmorMachineableBase" Abstract="True">
+    <techLevel>Spacer</techLevel>
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <researchPrerequisite>ReconArmor</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>RH2Bench_SEAFMachiningBench</li>
+      </recipeUsers>
+    </recipeMaker>
+	
+	<!-- Medium Armor -->
+	
+    <generateCommonality>2</generateCommonality>
+    <tradeTags>
+      <li>RH2_SEAF_HiTechArmor</li>
+      <li>RH2_SEAF_Armor</li>
+    </tradeTags>
+    <statBases>
+      <WorkToMake>45000</WorkToMake>
+      <MaxHitPoints>280</MaxHitPoints>
+      <Mass>9</Mass>
+      <Flammability>0.8</Flammability>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.4</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.46</ArmorRating_Heat>
+      <Insulation_Cold>80</Insulation_Cold>
+      <Insulation_Heat>10</Insulation_Heat>
+      <EquipDelay>11</EquipDelay>
+    </statBases>
+	
+	<equippedStatOffsets>
+    <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.32</VacuumResistance>	  
+    </equippedStatOffsets>
+	
+    <thingCategories>
+      <li>RH2Apparel_SEAF_Armor</li>
+    </thingCategories>
+	
+    <costList>
+      <ComponentSpacer>3</ComponentSpacer>
+      <Plasteel>80</Plasteel>
+      <Uranium>10</Uranium>
+    </costList>
+	
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      
+      <layers>
+        <li>Middle</li>
+      </layers>
+	  
+      <defaultOutfitTags>
+        <li>SEAF</li>
+      </defaultOutfitTags>
+      <useDeflectMetalEffect>true</useDeflectMetalEffect>
+      <soundWear>Wear_PowerArmor</soundWear>
+      <soundRemove>Remove_PowerArmor</soundRemove>
+    </apparel>
+
+    <comps>
+      <li Class="CompProperties_Biocodable"/>
+    </comps>
+    <thingSetMakerTags>
+      <li>RewardStandardHighFreq</li>
+    </thingSetMakerTags>
+  </ThingDef>
+  
+  
+  <!-- B-01 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_MediumArmorBase">
+    <defName>RH2ApparelHD2_B01Armor</defName>
+    <label>B-01 armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/B01_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/B-01/B01</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_B01</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+  
+    <statBases Inherit="False">  <!-- Padded +5 percent -->
+      <WorkToMake>45000</WorkToMake>
+      <MaxHitPoints>280</MaxHitPoints>
+      <Mass>9</Mass>
+      <Flammability>0.8</Flammability>
+      <ArmorRating_Sharp>0.97</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.46</ArmorRating_Heat>
+      <Insulation_Cold>32</Insulation_Cold>
+      <Insulation_Heat>9</Insulation_Heat>
+      <EquipDelay>11</EquipDelay>
+    </statBases>   
+	
+	  </ThingDef>
+	
+	<!-- DP-00 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_MediumArmorBase">
+    <defName>RH2ApparelHD2_DP00Armor</defName>
+    <label>DP-00 armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/DP00_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/DP-00/DP00</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_DP53</li>
+        <li>RHApparel_Helldiver_CreekVet</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+  
+    <statBases Inherit="False">  <!-- Padded +5 percent -->
+      <WorkToMake>45000</WorkToMake>
+      <MaxHitPoints>280</MaxHitPoints>
+      <Mass>9</Mass>
+      <Flammability>0.8</Flammability>
+      <ArmorRating_Sharp>0.97</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.46</ArmorRating_Heat>
+      <Insulation_Cold>32</Insulation_Cold>
+      <Insulation_Heat>9</Insulation_Heat>
+      <EquipDelay>11</EquipDelay>
+    </statBases> 
+	
+  </ThingDef>	
+	<!-- DP-53 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_MediumArmorBase">
+    <defName>RH2ApparelHD2_DP53Armor</defName>
+    <label>DP-53 armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/DP53_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/DP-53/DP53</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_DP53</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+	
+    <statBases Inherit="False">  <!-- Padded +5 percent -->
+      <WorkToMake>45000</WorkToMake>
+      <MaxHitPoints>280</MaxHitPoints>
+      <Mass>9</Mass>
+      <Flammability>0.8</Flammability>
+      <ArmorRating_Sharp>0.97</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.46</ArmorRating_Heat>
+      <Insulation_Cold>32</Insulation_Cold>
+      <Insulation_Heat>9</Insulation_Heat>
+      <EquipDelay>11</EquipDelay>
+    </statBases>    
+	
+	  </ThingDef>
+	  
+	<!-- SA-25 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_MediumArmorBase">
+    <defName>RH2ApparelHD2_SA25Armor</defName>
+    <label>SA-25 armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/SA25_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/SA-25/SA25</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_SA25</li>
+        <li>RHApparel_Helldiver_CreekVet</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+	
+    <statBases Inherit="False">  <!-- Padded +5 percent -->
+      <WorkToMake>45000</WorkToMake>
+      <MaxHitPoints>280</MaxHitPoints>
+      <Mass>9</Mass>
+      <Flammability>0.8</Flammability>
+      <ArmorRating_Sharp>0.97</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.46</ArmorRating_Heat>
+      <Insulation_Cold>32</Insulation_Cold>
+      <Insulation_Heat>9</Insulation_Heat>
+      <EquipDelay>11</EquipDelay>
+    </statBases>  
+	
+  </ThingDef>
+	<!-- CD-02 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_MediumArmorBase">
+    <defName>RH2ApparelHD2_CD02Armor</defName>
+    <label>CD-02 armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/CD02_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/CD-02_Chaosdiver/CD02</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_CD02</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+  
+    <statBases Inherit="False">  <!-- Padded +5 percent -->
+      <WorkToMake>45000</WorkToMake>
+      <MaxHitPoints>280</MaxHitPoints>
+      <Mass>9</Mass>
+      <Flammability>0.8</Flammability>
+      <ArmorRating_Sharp>0.97</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.46</ArmorRating_Heat>
+      <Insulation_Cold>32</Insulation_Cold>
+      <Insulation_Heat>9</Insulation_Heat>
+      <EquipDelay>11</EquipDelay>
+    </statBases>
+	
+  </ThingDef>	
+		<!-- TR-7 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_MediumArmorBase">
+    <defName>RH2ApparelHD2_TR7Armor</defName>
+    <label>TR-7 armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/TR7_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/TR-7/TR7</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_TR7</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+  
+
+			<!-- TR-40 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_MediumArmorBase">
+    <defName>RH2ApparelHD2_TR40Armor</defName>
+    <label>TR-40 armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/TR40_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/TR-40/TR40</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_TR40</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+			
+	
+	<!-- TR-117 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_MediumArmorBase">
+    <defName>RH2ApparelHD2_TR117Armor</defName>
+    <label>TR-117 armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/TR117Alpha_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/TR-117/TR117Alpha</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_TR40</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+  	
+	
+	<!-- UF-50 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_MediumArmorBase">
+    <defName>RH2ApparelHD2_UF50Armor</defName>
+    <label>UF-50 armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/UF50_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/UF-50/UF50</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_UF50</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+	
+	
+	<!-- UF-84 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_MediumArmorBase">
+    <defName>RH2ApparelHD2_UF84Armor</defName>
+    <label>UF-84 armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/UF84_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/UF-84/UF84</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_UF84</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+  	
+	
+	<!-- B-24 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_MediumArmorBase">
+    <defName>RH2ApparelHD2_B24Armor</defName>
+    <label>B-24 armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/B24Enforcer_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/B-24/B24Enforcer</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_B24</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+  
+    <statBases Inherit="True">  <!-- Explosive resist -->
+      <ArmorRating_Blunt>0.70</ArmorRating_Blunt>
+    </statBases>	
+	
+ </ThingDef>	
+ 
+	<!-- AF-91 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_MediumArmorBase">
+    <defName>RH2ApparelHD2_AF91Armor</defName>
+    <label>AF-91 armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/AF91_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/AF-91/AF91</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_AF91</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+  
+    <equippedStatOffsets>
+      <ToxicEnvironmentResistance>0.9</ToxicEnvironmentResistance>  
+    </equippedStatOffsets>
+  
+ </ThingDef>	
+	
+	<!-- CE-81 -->
+
+  <ThingDef ParentName="RH2ApparelHD2_MediumArmorBase">
+    <defName>RH2ApparelHD2_CE81Armor</defName>
+    <label>CE-81 armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers.</description>
+   
+    <graphicData>
+      <texPath>Things/Apparel/Display/CE81_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+
+   <apparel>
+	<wornGraphicPath>Things/Apparel/Armor/CE-81/CE81</wornGraphicPath>
+	<useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_Helldiver_CE81</li>
+        <li>RHApparel_Helldiver_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+ 
+	
+</Defs>

@@ -1,0 +1,156 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_SEAFHelmet</defName>
+    <label>SEAF helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is used by Super Earth Armed Forces personnel..</description>
+    <graphicData>
+      <texPath>Things/Apparel/Display/SEAFHeadgear_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Apparel/Armor/SEAF/SEAFHeadgear</wornGraphicPath>
+      <useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_SEAF_BasicTrooper</li>
+        <li>RHApparel_SEAF_Set</li>
+      </tags>
+    </apparel>
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="RH2ApparelHD2_MediumArmorBase">
+    <defName>RH2ApparelHD2_SEAFArmor</defName>
+    <label>SEAF armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is used by Super Earth Armed Forces personnel.</description>
+    <graphicData>
+      <texPath>Things/Apparel/Display/SEAF_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Apparel/Armor/SEAF/SEAF</wornGraphicPath>
+      <useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_SEAF_BasicTrooper</li>
+        <li>RHApparel_SEAF_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_SEAFTrooperHelmet</defName>
+    <label>SEAF trooper helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is used by Super Earth Armed Forces personnel.</description>
+    <graphicData>
+      <texPath>Things/Apparel/Display/SEAFTrooperHeadgear_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Apparel/Armor/SEAF_Trooper/SEAFTrooperHeadgear</wornGraphicPath>
+      <useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_SEAF_Set</li>
+      </tags>
+    </apparel>
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="RH2ApparelHD2_HeavyArmorBase">
+    <defName>RH2ApparelHD2_SEAFTrooperArmor</defName>
+    <label>SEAF trooper armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is used by Super Earth Armed Forces personnel.</description>
+    <graphicData>
+      <texPath>Things/Apparel/Display/SEAF_Trooper_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+    <equippedStatOffsets>
+      <MoveSpeed>0.4</MoveSpeed>
+    </equippedStatOffsets>
+    <apparel>
+      <wornGraphicPath>Things/Apparel/Armor/SEAF_Trooper/SEAF_Trooper</wornGraphicPath>
+      <useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_SEAF_PatrolTrooper</li>
+        <li>RHApparel_SEAF_Set</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="RH2ApparelHD2_ArmorHelmetBase">
+    <defName>RH2ApparelHD2_SEAFHeavyHelmet</defName>
+    <label>SEAF heavy helmet</label>
+    <description>A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is used by Super Earth Armed Forces personnel.</description>
+    <graphicData>
+      <texPath>Things/Apparel/Display/SEAFHeavyHeadgear_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Apparel/Armor/SEAF_Heavy/SEAFHeavyHeadgear</wornGraphicPath>
+      <useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_SEAF_HeavyTrooper</li>
+        <li>RHApparel_SEAF_Set</li>
+      </tags>
+    </apparel>
+    <equippedStatOffsets>
+      <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.70</VacuumResistance>
+    </equippedStatOffsets>
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <displayPriority>110</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="RH2ApparelHD2_HeavyArmorBase">
+    <defName>RH2ApparelHD2_SEAFHeavyArmor</defName>
+    <label>SEAF heavy armor</label>
+    <description>A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is used by Super Earth Armed Forces personnel.</description>
+    <graphicData>
+      <texPath>Things/Apparel/Display/SEAF_Heavy_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Apparel/Armor/SEAF_Heavy/SEAF_Heavy</wornGraphicPath>
+      <useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>RHApparel_SEAF_HeavyTrooper</li>
+        <li>RHApparel_SEAF_Set</li>
+      </tags>
+    </apparel>
+    <equippedStatOffsets>
+      <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.35</VacuumResistance>
+    </equippedStatOffsets>
+    <recipeMaker>
+      <displayPriority>115</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+
+</Defs>

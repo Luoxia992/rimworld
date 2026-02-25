@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+<name>[RH2] Helldivers: Super Apparel</name>
+<author>Chicken Plucker</author>
+	<packageId>RH2.Helldivers.Super.Apparel</packageId>
+	<supportedVersions>
+	<li>1.5</li>
+	<li>1.6</li>
+	</supportedVersions>
+<description>SEAF apparel. Spread managed democracy throughout the galaxy.
+
+Features:
+- 27 Helldivers 2 super armour sets
+- 11 Super capes
+- 1 new super crafting bench
+
+Credits:
+Artemiish - Apparel art
+BlackMarket420 - Apparel art
+TMC - Apparel art
+DanDMan68 - Apparel art
+Fiendakko - Workbench art
+Chicken Plucker - Coding
+EPG-6 - SEAF Specialist designs
+Arrowhead Games - Helldivers 2
+Sheriff - Ko-fi support
+</description>
+</ModMetaData>

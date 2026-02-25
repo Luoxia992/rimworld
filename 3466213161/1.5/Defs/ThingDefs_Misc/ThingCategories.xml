@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- RN Apparel -->
+  
+
+  <ThingCategoryDef>
+    <defName>RH2Apparel_SEAF_Apparel</defName>
+    <label>super apparel</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>  
+
+  <ThingCategoryDef>
+    <defName>RH2Apparel_SEAFBelts</defName>
+    <label>super accessories</label>
+    <parent>RH2Apparel_SEAF_Apparel</parent>
+  </ThingCategoryDef>
+
+    <!-- Shell -->
+  
+   <ThingCategoryDef>
+    <defName>RH2Apparel_SEAF_OnSkin</defName>
+    <label>super clothing</label>
+    <parent>RH2Apparel_SEAF_Apparel</parent>
+  </ThingCategoryDef>  
+  
+  <ThingCategoryDef>
+    <defName>RH2Apparel_SEAF_Capes</defName>
+    <label>super capes</label>
+    <parent>RH2Apparel_SEAF_Apparel</parent>
+  </ThingCategoryDef>  
+  
+   <ThingCategoryDef>
+    <defName>RH2Apparel_SEAF_Armor</defName>
+    <label>super armor</label>
+    <parent>RH2Apparel_SEAF_Apparel</parent>
+  </ThingCategoryDef>     
+
+  <!-- Headgear Main -->
+  
+        <ThingCategoryDef>
+      <defName>RH2Headgear_Main</defName>
+      <label>RH2 headgear</label>
+      <parent>Headgear</parent>
+    </ThingCategoryDef>
+  
+  	<ThingCategoryDef>
+      <defName>RH2Headgear_Headgear</defName>
+      <label>SEAF headgear</label>
+      <parent>RH2Headgear_Main</parent>
+    </ThingCategoryDef>
+  
+
+</Defs>

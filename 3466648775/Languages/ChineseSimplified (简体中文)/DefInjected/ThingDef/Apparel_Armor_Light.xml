@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: CE-07 armor -->
+  <RH2ApparelHD2_CE07Armor.label>CE-07“拆除专家”装甲</RH2ApparelHD2_CE07Armor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is often used by Helldiver scout. -->
+  <RH2ApparelHD2_CE07Armor.description>原本是月球地形改造人员的装备，足以承受气压、温度和个人速度的急剧变化。</RH2ApparelHD2_CE07Armor.description>
+  
+  <!-- EN: CE-07 helmet -->
+  <RH2ApparelHD2_CE07Helmet.label>CE-07“拆除专家”头盔</RH2ApparelHD2_CE07Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is often used by Helldiver scout. -->
+  <RH2ApparelHD2_CE07Helmet.description>原本是月球地形改造人员的装备，足以承受气压、温度和个人速度的急剧变化。</RH2ApparelHD2_CE07Helmet.description>
+  
+  <!-- EN: CM-21 armor -->
+  <RH2ApparelHD2_CM21Armor.label>CM-21“战壕护理员”装甲</RH2ApparelHD2_CM21Armor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is often used by Helldiver scout. -->
+  <RH2ApparelHD2_CM21Armor.description>按照原本的设计，这套盔甲应该配备多种战场医疗设备，现在则是携带了大量的治疗剂。</RH2ApparelHD2_CM21Armor.description>
+  
+  <!-- EN: CM-21 helmet -->
+  <RH2ApparelHD2_CM21Helmet.label>CM-21“战壕护理员”头盔</RH2ApparelHD2_CM21Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is often used by Helldiver scout. -->
+  <RH2ApparelHD2_CM21Helmet.description>按照原本的设计，这套盔甲应该配备多种战场医疗设备，现在则是携带了大量的治疗剂。</RH2ApparelHD2_CM21Helmet.description>
+  
+  <!-- EN: PH-9 armor -->
+  <RH2ApparelHD2_PH9Armor.label>PH-9“掠食者”装甲</RH2ApparelHD2_PH9Armor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is often used by Helldiver scout. -->
+  <RH2ApparelHD2_PH9Armor.description>以毒蛇突击队老兵“杰克尔六号”的制服为基础设计而成。第一次星系战争期间，这位老兵仅凭机枪、小刀和轨道激光炮就拦下了努布拉里亚的整只终结族大军。</RH2ApparelHD2_PH9Armor.description>
+  
+  <!-- EN: PH-9 helmet -->
+  <RH2ApparelHD2_PH9Helmet.label>PH-9“掠食者头盔</RH2ApparelHD2_PH9Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is often used by Helldiver scout. -->
+  <RH2ApparelHD2_PH9Helmet.description>以毒蛇突击队老兵“杰克尔六号”的制服为基础设计而成。第一次星系战争期间，这位老兵仅凭机枪、小刀和轨道激光炮就拦下了努布拉里亚的整只终结族大军。</RH2ApparelHD2_PH9Helmet.description>
+  
+  <!-- EN: SC-30 armor -->
+  <RH2ApparelHD2_SC30Armor.label>SC-30“开路侦察兵”装甲</RH2ApparelHD2_SC30Armor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is often used by Helldiver scout. -->
+  <RH2ApparelHD2_SC30Armor.description>享有专利的纤维材料可吸收可见光、红外线和紫外线辐射，躲过所有已知物种的侦测。</RH2ApparelHD2_SC30Armor.description>
+  
+  <!-- EN: SC-30 helmet -->
+  <RH2ApparelHD2_SC30Helmet.label>SC-30“开路侦察兵”头盔</RH2ApparelHD2_SC30Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is often used by Helldiver scout. -->
+  <RH2ApparelHD2_SC30Helmet.description>享有专利的纤维材料可吸收可见光、红外线和紫外线辐射，躲过所有已知物种的侦测。</RH2ApparelHD2_SC30Helmet.description>
+  
+  <!-- EN: SC-34 armor -->
+  <RH2ApparelHD2_SC34Armor.label>SC-34“深入敌阵”装甲</RH2ApparelHD2_SC34Armor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is often used by Helldiver scout. -->
+  <RH2ApparelHD2_SC34Armor.description>这套服装配备钚238核能电池，在穿戴者失去生命体征很长时间后，电池依然能支撑设备完成环境扫描。</RH2ApparelHD2_SC34Armor.description>
+  
+  <!-- EN: SC-34 helmet -->
+  <RH2ApparelHD2_SC34Helmet.label>SC-34“深入敌阵”头盔</RH2ApparelHD2_SC34Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is often used by Helldiver scout. -->
+  <RH2ApparelHD2_SC34Helmet.description>这套服装配备钚238核能电池，在穿戴者失去生命体征很长时间后，电池依然能支撑设备完成环境扫描。</RH2ApparelHD2_SC34Helmet.description>
+  
+  <!-- EN: SC-37 armor -->
+  <RH2ApparelHD2_SC37Armor.label>SC-37“军团士兵”装甲</RH2ApparelHD2_SC37Armor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is often used by Helldiver scout. -->
+  <RH2ApparelHD2_SC37Armor.description>这套盔甲脱胎于古老的“超级地球军团”制服。后者是绝地潜兵的前身，但是不像绝地潜兵这样忠心爱国。</RH2ApparelHD2_SC37Armor.description>
+  
+  <!-- EN: SC-37 helmet -->
+  <RH2ApparelHD2_SC37Helmet.label>SC-37“军团士兵”头盔</RH2ApparelHD2_SC37Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is often used by Helldiver scout. -->
+  <RH2ApparelHD2_SC37Helmet.description>这套盔甲脱胎于古老的“超级地球军团”制服。后者是绝地潜兵的前身，但是不像绝地潜兵这样忠心爱国。</RH2ApparelHD2_SC37Helmet.description>
+  
+  <!-- EN: UF-16 armor -->
+  <RH2ApparelHD2_UF16Armor.label>UF-16“督察员”装甲</RH2ApparelHD2_UF16Armor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is often used by Helldiver scout. -->
+  <RH2ApparelHD2_UF16Armor.description>这套盔甲因《真理执行者：真理的执行者》悬疑小说而闻名，让人想起那些保护我们免受叛国谣言蛊惑的爱国典范。</RH2ApparelHD2_UF16Armor.description>
+  
+  <!-- EN: UF-16 helmet -->
+  <RH2ApparelHD2_UF16Helmet.label>UF-16“督察员”头盔</RH2ApparelHD2_UF16Helmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is often used by Helldiver scout. -->
+  <RH2ApparelHD2_UF16Helmet.description>这套盔甲因《真理执行者：真理的执行者》悬疑小说而闻名，让人想起那些保护我们免受叛国谣言蛊惑的爱国典范。</RH2ApparelHD2_UF16Helmet.description>
+  
+</LanguageData>

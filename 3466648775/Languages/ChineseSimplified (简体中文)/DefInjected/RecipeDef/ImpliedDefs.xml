@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: 制作海军装甲 -->
+  <Make_Apparel_PowerArmor.label>制作海军装甲</Make_Apparel_PowerArmor.label>
+  <!-- EN: 制作海军装甲。 -->
+  <Make_Apparel_PowerArmor.description>制作海军装甲。</Make_Apparel_PowerArmor.description>
+  <!-- EN: 正在制作海军装甲。 -->
+  <Make_Apparel_PowerArmor.jobString>制作中。</Make_Apparel_PowerArmor.jobString>
+  
+</LanguageData>

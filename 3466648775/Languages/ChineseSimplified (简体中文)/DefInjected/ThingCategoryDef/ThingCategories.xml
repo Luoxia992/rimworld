@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: super apparel -->
+  <RH2Apparel_SEAF_Apparel.label>超级地球服装</RH2Apparel_SEAF_Apparel.label>
+  
+  <!-- EN: super armor -->
+  <RH2Apparel_SEAF_Armor.label>超级地球盔甲</RH2Apparel_SEAF_Armor.label>
+  
+  <!-- EN: super capes -->
+  <RH2Apparel_SEAF_Capes.label>超级地球披肩</RH2Apparel_SEAF_Capes.label>
+  
+  <!-- EN: super clothing -->
+  <RH2Apparel_SEAF_OnSkin.label>超级地球衣服</RH2Apparel_SEAF_OnSkin.label>
+  
+  <!-- EN: super accessories -->
+  <RH2Apparel_SEAFBelts.label>超级地球附件</RH2Apparel_SEAFBelts.label>
+  
+  <!-- EN: SEAF headgear -->
+  <RH2Headgear_Headgear.label>SEAF头盔</RH2Headgear_Headgear.label>
+  
+  <!-- EN: RH2 headgear -->
+  <RH2Headgear_Main.label>RH2头盔</RH2Headgear_Main.label>
+  
+</LanguageData>

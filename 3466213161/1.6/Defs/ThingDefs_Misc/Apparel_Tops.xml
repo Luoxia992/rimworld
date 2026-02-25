@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+      <!-- Brandit Flight Suit -->
+  
+  
+  <ThingDef ParentName="ApparelMakeableBase">
+    <defName>RH2ApparelHD2_SuperCitizen_Casuals</defName>
+    <description>The Super Citizen's Outfit is the standard-issue civilian uniform of Super Earth, designed to promote unity, discipline, and unwavering patriotism. Made from durable, regulation-grade fabric in iconic blue, it’s worn by citizens across the galaxy as a daily reminder of their duty, privilege, and freedom under managed democracy. Stylish enough for public assemblies — functional enough for ration lines.</description>
+    <label>super citizen casuals</label>
+    <graphicData>
+      <texPath>Things/Apparel/Display/SuperCitizenCasuals_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.0</drawSize>
+    </graphicData>
+    <costStuffCount>140</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints>
+      <WorkToMake>4000</WorkToMake>
+      <Mass>0.55</Mass>
+	  <Flammability>0.65</Flammability>
+      <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.30</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>1.5</EquipDelay>
+    </statBases>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+		<li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Apparel/Onskin/SuperCitizenCasuals/SuperCitizenCasuals</wornGraphicPath>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <tags>
+        <li>RHApparel_SuperCitizen_Onskin</li>
+      </tags>
+      <defaultOutfitTags>
+        <li>Worker</li>
+        <li>Soldier</li>
+      </defaultOutfitTags>
+	   <useWornGraphicMask>true</useWornGraphicMask>
+	  <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+    </apparel>
+	
+	  <recipeMaker>
+	  <researchPrerequisite>ComplexClothing</researchPrerequisite>
+      <displayPriority>235</displayPriority>
+	  <recipeUsers Inherit="False">
+        <li>RH2Bench_SEAFMachiningBench</li>
+      </recipeUsers>
+    </recipeMaker>
+	
+	<thingCategories Inherit="False">
+      <li>RH2Apparel_SEAF_OnSkin</li>
+    </thingCategories>
+	
+  </ThingDef>
+  
+</Defs>

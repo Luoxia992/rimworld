@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: marine armor -->
+  <Apparel_PowerArmor.label>海军装甲</Apparel_PowerArmor.label>
+  <!-- EN: A suit of powered armor. Layered plasteel-weave plates are very effective at stopping attacks, with few vulnerable joint sections. Neuro-memetic assistors allow a human to wear the armor and still move easily.\n\nArmor like this is often used by rapid-incursion space marines. -->
+  <Apparel_PowerArmor.description>一套标准动力装甲，从颈部到脚部都覆盖有玻璃钢纤维装甲板，能够十分有效地防御攻击。位于装甲中段的神经模因辅助装置让人在穿着它时仍然能够轻松行动。\n\n像这样的头盔通常由执行快速突击任务的太空陆战队员使用。</Apparel_PowerArmor.description>
+  
+  <!-- EN: SEAF armor -->
+  <RH2ApparelHD2_SEAFArmor.label>SEAF装甲</RH2ApparelHD2_SEAFArmor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is used by Super Earth Armed Forces personnel. -->
+  <RH2ApparelHD2_SEAFArmor.description>一套标准动力装甲，从颈部到脚部都覆盖有玻璃钢纤维装甲板，能够十分有效地防御攻击。位于装甲中段的神经模因辅助装置让人在穿着它时仍然能够轻松行动。\n\n像这样的盔甲通常由SEAF队员使用。</RH2ApparelHD2_SEAFArmor.description>
+  
+  <!-- EN: SEAF heavy armor -->
+  <RH2ApparelHD2_SEAFHeavyArmor.label>SEAF重型装甲</RH2ApparelHD2_SEAFHeavyArmor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is used by Super Earth Armed Forces personnel. -->
+  <RH2ApparelHD2_SEAFHeavyArmor.description>一套标准动力装甲，从颈部到脚部都覆盖有玻璃钢纤维装甲板，能够十分有效地防御攻击。位于装甲中段的神经模因辅助装置让人在穿着它时仍然能够轻松行动。\n\n像这样的盔甲通常由SEAF队员使用</RH2ApparelHD2_SEAFHeavyArmor.description>
+  
+  <!-- EN: SEAF heavy helmet -->
+  <RH2ApparelHD2_SEAFHeavyHelmet.label>SEAF重型头盔</RH2ApparelHD2_SEAFHeavyHelmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is used by Super Earth Armed Forces personnel.. -->
+  <RH2ApparelHD2_SEAFHeavyHelmet.description>一套标准动力装甲，从颈部到脚部都覆盖有玻璃钢纤维装甲板，能够十分有效地防御攻击。位于装甲中段的神经模因辅助装置让人在穿着它时仍然能够轻松行动。\n\n像这样的盔甲通常由SEAF队员使用</RH2ApparelHD2_SEAFHeavyHelmet.description>
+  
+  <!-- EN: SEAF helmet -->
+  <RH2ApparelHD2_SEAFHelmet.label>SEAF头盔</RH2ApparelHD2_SEAFHelmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is used by Super Earth Armed Forces personnel.. -->
+  <RH2ApparelHD2_SEAFHelmet.description>一套标准动力装甲，从颈部到脚部都覆盖有玻璃钢纤维装甲板，能够十分有效地防御攻击。位于装甲中段的神经模因辅助装置让人在穿着它时仍然能够轻松行动。\n\n像这样的盔甲通常由SEAF队员使用</RH2ApparelHD2_SEAFHelmet.description>
+  
+  <!-- EN: SEAF trooper armor -->
+  <RH2ApparelHD2_SEAFTrooperArmor.label>SEAF游骑兵装甲</RH2ApparelHD2_SEAFTrooperArmor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this is used by Super Earth Armed Forces personnel. -->
+  <RH2ApparelHD2_SEAFTrooperArmor.description>一套标准动力装甲，从颈部到脚部都覆盖有玻璃钢纤维装甲板，能够十分有效地防御攻击。位于装甲中段的神经模因辅助装置让人在穿着它时仍然能够轻松行动。\n\n像这样的盔甲通常由SEAF队员使用</RH2ApparelHD2_SEAFTrooperArmor.description>
+  
+  <!-- EN: SEAF trooper helmet -->
+  <RH2ApparelHD2_SEAFTrooperHelmet.label>SEAF游骑兵头盔</RH2ApparelHD2_SEAFTrooperHelmet.label>
+  <!-- EN: A high-tech armored helmet with a built-in status computer and a protective plasteel-weave plate.\n\nArmor like this is used by Super Earth Armed Forces personnel.. -->
+  <RH2ApparelHD2_SEAFTrooperHelmet.description>一套标准动力装甲，从颈部到脚部都覆盖有玻璃钢纤维装甲板，能够十分有效地防御攻击。位于装甲中段的神经模因辅助装置让人在穿着它时仍然能够轻松行动。\n\n像这样的盔甲通常由SEAF队员使用</RH2ApparelHD2_SEAFTrooperHelmet.description>
+  
+</LanguageData>

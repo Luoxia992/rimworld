@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: AF-91 armor -->
+  <RH2ApparelHD2_AF91Armor.label>AF-91“实地化学家”装甲</RH2ApparelHD2_AF91Armor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_AF91Armor.description>这套盔甲配备看似友好的头盔，一眼就能辨别灵感源自深受孩童喜爱的节目“科研潜兵珍·施莱佛”</RH2ApparelHD2_AF91Armor.description>
+  
+  <!-- EN: B-01 armor -->
+  <RH2ApparelHD2_B01Armor.label>B-01“战术”装甲</RH2ApparelHD2_B01Armor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_B01Armor.description>超级地球制式装甲，使用驱逐舰舰体的同种钛合金制成。</RH2ApparelHD2_B01Armor.description>
+  
+  <!-- EN: B-24 armor -->
+  <RH2ApparelHD2_B24Armor.label>B-24“执行者”装甲</RH2ApparelHD2_B24Armor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_B24Armor.description>实地测试中，有84%的使用者表示此盔甲改善了他们的体态，也提升了他们的自尊心。</RH2ApparelHD2_B24Armor.description>
+  
+  <!-- EN: CD-02 armor -->
+  <RH2ApparelHD2_CD02Armor.label>CD-02“突击”装甲</RH2ApparelHD2_CD02Armor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_CD02Armor.description>超级地球制式装甲，使用驱逐舰舰体的同种钛合金制成。\n\n译者注：游戏里并没有这套盔甲，因此沿用B-01的翻译。\n其实原文都是照搬的海军/斥候盔甲的描述，我觉得这样很没意思因此使用HD2的游戏文本。</RH2ApparelHD2_CD02Armor.description>
+  
+  <!-- EN: CE-81 armor -->
+  <RH2ApparelHD2_CE81Armor.label>CE-81“巨人”装甲</RH2ApparelHD2_CE81Armor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_CE81Armor.description>最耐用的工兵盔甲之一。每一套盔甲的质量检测流程都是抵抗一只成年强袭虫的冲撞。</RH2ApparelHD2_CE81Armor.description>
+  
+  <!-- EN: DP-00 armor -->
+  <RH2ApparelHD2_DP00Armor.label>DP-00“战术”装甲</RH2ApparelHD2_DP00Armor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_DP00Armor.description>每位市民都认识这套经典盔甲：在第一次星系战争，绝地潜兵英雄就是穿着它彻底击败终结族、生化人和光能者。</RH2ApparelHD2_DP00Armor.description>
+  
+  <!-- EN: DP-53 armor -->
+  <RH2ApparelHD2_DP53Armor.label>DP-53“自由救星”装甲</RH2ApparelHD2_DP53Armor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_DP53Armor.description>如实还原巅峰之战的盔甲。尊重他们的遗产，骄傲地将其穿在身上。</RH2ApparelHD2_DP53Armor.description>
+  
+  <!-- EN: SA-25 armor -->
+  <RH2ApparelHD2_SA25Armor.label>SA-25“钢铁士兵”装甲</RH2ApparelHD2_SA25Armor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_SA25Armor.description>为维持盔甲的良好性能，制造者建议避免长时间将盔甲浸入咸水。</RH2ApparelHD2_SA25Armor.description>
+  
+  <!-- EN: TR-117 armor -->
+  <RH2ApparelHD2_TR117Armor.label>TR-117“阿尔法指挥官”装甲</RH2ApparelHD2_TR117Armor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_TR117Armor.description>为那些强大自信到不需要任何保证的战士而设计。</RH2ApparelHD2_TR117Armor.description>
+  
+  <!-- EN: TR-40 armor -->
+  <RH2ApparelHD2_TR40Armor.label>TR-40“金鹰”装甲</RH2ApparelHD2_TR40Armor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_TR40Armor.description>穿上这套可见度极高的装甲，缭绕烟雾和喷溅的内脏都挡不住你的风采。</RH2ApparelHD2_TR40Armor.description>
+  
+  <!-- EN: TR-7 armor -->
+  <RH2ApparelHD2_TR7Armor.label>TR-7“形象大使”装甲</RH2ApparelHD2_TR7Armor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_TR7Armor.description>SUMY公司制作的促销盔甲，是大获成功的冷冻酸奶营销策略的一部分。</RH2ApparelHD2_TR7Armor.description>
+  
+  <!-- EN: UF-50 armor -->
+  <RH2ApparelHD2_UF50Armor.label>UF-50“猎犬”装甲</RH2ApparelHD2_UF50Armor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_UF50Armor.description>赋予盔甲标志性光泽的红色20,000颜料恐会导致DNA快速解旋，建议用户不要划伤漆面。</RH2ApparelHD2_UF50Armor.description>
+  
+  <!-- EN: UF-84 armor -->
+  <RH2ApparelHD2_UF84Armor.label>UF-84“疑虑克星”装甲</RH2ApparelHD2_UF84Armor.label>
+  <!-- EN: A suit of light partially-powered armor, designed to permit quick movement. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic assistors in the lower body allow a human to wear the armor and still move easily.\n\nArmor like this are used as standard issue armor by Helldivers. -->
+  <RH2ApparelHD2_UF84Armor.description>即要看使是最顽固的异见分子，只到这套盔甲，就会弃暗投明。</RH2ApparelHD2_UF84Armor.description>
+  
+</LanguageData>
